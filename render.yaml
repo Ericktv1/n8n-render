@@ -8,13 +8,13 @@ services:
       - key: N8N_BASIC_AUTH_ACTIVE
         value: "true"
       - key: N8N_BASIC_AUTH_USER
-        value: "admin"
+        value: "erick"
       - key: N8N_BASIC_AUTH_PASSWORD
         value: "12345"
       - key: N8N_PORT
         value: "5678"
       - key: N8N_ENCRYPTION_KEY
-        value: "miclavesupersegura123"
+        value: "Er1cktrujill0"
       - key: DB_TYPE
         value: "postgresdb"
       - key: DB_POSTGRESDB_CONNECTION_STRING
