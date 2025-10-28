@@ -20,6 +20,6 @@ services:
       - key: DB_POSTGRESDB_CONNECTION_STRING
         value: "postgresql://erick:H4pGwEyCiJ43YR48TPy6Vm7wiIjUVTyq@dpg-d40huujipnbc73b2jkq0-a/flujos"
       - key: WEBHOOK_URL
-        value: "https://n8n.onrender.com/"
+        value: "https://n8n-render-kx2o.onrender.com"
       - key: TZ
         value: "America/Bogota"
